@@ -1,5 +1,7 @@
 # Kartenschatz
 
+**App:** https://mclil.github.io/kartenschatz/
+
 Sammelkarten-Inventar als PWA fürs iPad. Phase 1: Karten suchen und hinzufügen, Sammlung mit Wert,
 Tausch/Verkauf/Verschenkt mit Verlauf, Wunschliste, Tauschliste, Sicherung als Datei, offline nutzbar.
 
